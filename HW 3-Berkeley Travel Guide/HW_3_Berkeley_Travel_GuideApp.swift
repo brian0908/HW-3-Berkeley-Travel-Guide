@@ -11,7 +11,10 @@ import SwiftUI
 struct HW_3_Berkeley_Travel_GuideApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+			NavigationStack{
+				HomeView()
+			
+			}
         }
     }
 }
